@@ -1,0 +1,13 @@
+sex,model,n_DEG,shared_with_primary,pct_of_primary_retained,median_absLFC
+Female,"ComBat matrix, ~ group (primary)",5131,5131,100,0.192
+Female,"ComBat matrix, ~ group + study",5101,5046,98.3,0.193
+Female,"ComBat matrix, ~ group + 3 cell-composition PCs",2709,2535,49.4,0.168
+Female,"ComBat matrix, ~ group + study + 3 cell-composition PCs",2542,2395,46.7,0.168
+Female,"pre-ComBat matrix, ~ group + batch",4780,4570,89.1,0.204
+Female,"pre-ComBat matrix, ~ group + batch + 3 cell-composition PCs",2186,2089,40.7,0.185
+Male,"ComBat matrix, ~ group (primary)",5820,5820,100,0.337
+Male,"ComBat matrix, ~ group + study",5653,5377,92.4,0.346
+Male,"ComBat matrix, ~ group + 3 cell-composition PCs",1450,1387,23.8,0.386
+Male,"ComBat matrix, ~ group + study + 3 cell-composition PCs",1721,1610,27.7,0.38
+Male,"pre-ComBat matrix, ~ group + batch",5612,5144,88.4,0.386
+Male,"pre-ComBat matrix, ~ group + batch + 3 cell-composition PCs",2772,2396,41.2,0.373

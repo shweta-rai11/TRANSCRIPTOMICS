@@ -1,0 +1,31 @@
+A. train reconstruction max|err| batch_full: 1.78e-15 
+   study-level batch max|err|: 3.88 
+B. reproduced hold-out vs saved: max|diff| 0 
+C. 20-sample subset vs full run: max|diff| 0 
+   delta.star summary (all genes, batches): 0.473 0.95 1.72 
+   training RA proportion: 0.563 
+   mean|diff| vs labels_used, all_HC : 0.0108  max: 0.559 
+   mean|diff| vs labels_used, all_RA : 0.0088  max: 0.559 
+   mean|diff| vs labels_used, train_prevalence : 0.00966  max: 0.315 
+D. F panel: C6orf136,ESYT1,GNL1,IKZF3,MED1,SMARCC2 | hold-out n=61 (RA 36, HC 25)
+   labels_used       within-hold-out z: 0.823 (0.719-0.928) | training-scale z: 0.828 (0.725-0.930)
+   all_HC            within-hold-out z: 0.828 (0.724-0.931) | training-scale z: 0.826 (0.721-0.930)
+   all_RA            within-hold-out z: 0.838 (0.738-0.938) | training-scale z: 0.840 (0.741-0.939)
+   train_prevalence  within-hold-out z: 0.834 (0.734-0.935) | training-scale z: 0.836 (0.735-0.936)
+      C6orf136 per-gene AUC labels_used 0.804 | label-free 0.798
+      ESYT1 per-gene AUC labels_used 0.800 | label-free 0.802
+      GNL1 per-gene AUC labels_used 0.593 | label-free 0.600
+      IKZF3 per-gene AUC labels_used 0.660 | label-free 0.686
+      MED1 per-gene AUC labels_used 0.713 | label-free 0.717
+      SMARCC2 per-gene AUC labels_used 0.837 | label-free 0.844
+D. M panel: ESYT1,HLA-DMA,INPP5B,MED1,SMARCC2,VPS52 | hold-out n=13 (RA 6, HC 7)
+   labels_used       within-hold-out z: 1.000 (1.000-1.000) | training-scale z: 1.000 (1.000-1.000)
+   all_HC            within-hold-out z: 1.000 (1.000-1.000) | training-scale z: 1.000 (1.000-1.000)
+   all_RA            within-hold-out z: 1.000 (1.000-1.000) | training-scale z: 1.000 (1.000-1.000)
+   train_prevalence  within-hold-out z: 1.000 (1.000-1.000) | training-scale z: 1.000 (1.000-1.000)
+      ESYT1 per-gene AUC labels_used 1.000 | label-free 1.000
+      HLA-DMA per-gene AUC labels_used 0.952 | label-free 0.952
+      INPP5B per-gene AUC labels_used 0.952 | label-free 0.976
+      MED1 per-gene AUC labels_used 0.976 | label-free 0.976
+      SMARCC2 per-gene AUC labels_used 1.000 | label-free 1.000
+      VPS52 per-gene AUC labels_used 1.000 | label-free 1.000
